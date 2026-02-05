@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Космические исследования | Галерея</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fas fa-rocket"></i>
+                    <span>SpaceExplorer</span>
+                </a>
+                <div class="hamburger">☰</div>
+                <ul class="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Главная</a></li>
+                    <li><a href="missions.html"><i class="fas fa-satellite"></i> Миссии</a></li>
+                    <li><a href="planets.html"><i class="fas fa-globe-americas"></i> Планеты</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" style="background: radial-gradient(circle at center, rgba(255, 100, 255, 0.1) 0%, transparent 70%);">
+            <div class="container">
+                <h1>Космическая галерея</h1>
+                <p>Удивительные фотографии космоса, планет и космических аппаратов</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Фильтры галереи</h2>
+                <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px;">
+                    <button onclick="filterGallery('all')" class="btn" style="padding: 8px 20px;">Все</button>
+                    <button onclick="filterGallery('mars')" class="btn" style="padding: 8px 20px; background: linear-gradient(90deg, #ff6b6b, #ffa726);">Марс</button>
+                    <button onclick="filterGallery('iss')" class="btn" style="padding: 8px 20px; background: linear-gradient(90deg, #42a5f5, #26c6da);">МКС</button>
+                    <button onclick="filterGallery('nebula')" class="btn" style="padding: 8px 20px; background: linear-gradient(90deg, #ab47bc, #7e57c2);">Туманности</button>
+                    <button onclick="filterGallery('launch')" class="btn" style="padding: 8px 20px; background: linear-gradient(90deg, #66bb6a, #26a69a);">Запуски</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- Галерея будет загружена через JavaScript -->
+                    <div class="gallery-item">
+                        <img src="https://source.unsplash.com/600x400/?space,stars" alt="Звездное небо" loading="lazy">
+                        <div class="gallery-info">
+                            <h4>Звездное небо</h4>
+                            <p>Красивое звездное небо</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://source.unsplash.com/600x400/?space,galaxy" alt="Галактика" loading="lazy">
+                        <div class="gallery-info">
+                            <h4>Галактика Андромеды</h4>
+                            <p>Наша соседняя галактика</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://source.unsplash.com/600x400/?space,earth" alt="Земля из космоса" loading="lazy">
+                        <div class="gallery
